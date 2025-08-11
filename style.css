@@ -1,0 +1,99 @@
+/* General Page Styling */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    background: #f4f4f9;
+    color: #333;
+}
+
+/* Header Section */
+header {
+    background: linear-gradient(135deg, #4a90e2, #007BFF);
+    color: white;
+    padding: 30px 20px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+    letter-spacing: 1px;
+}
+
+header p {
+    margin: 8px 0;
+    font-size: 1rem;
+}
+
+header a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+header a:hover {
+    text-decoration: underline;
+}
+
+/* Resume Button */
+header a[style] {
+    background: #ff9800 !important;
+    padding: 10px 18px !important;
+    border-radius: 25px !important;
+    font-weight: bold;
+    transition: background 0.3s ease;
+}
+
+header a[style]:hover {
+    background: #e68900 !important;
+}
+
+/* Section Styling */
+section {
+    max-width: 900px;
+    margin: auto;
+    background: white;
+    padding: 25px;
+    margin-top: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+section h2 {
+    color: #007BFF;
+    border-bottom: 2px solid #007BFF;
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+}
+
+section ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+section ul li {
+    background: #f9f9f9;
+    padding: 10px;
+    margin: 6px 0;
+    border-radius: 5px;
+    transition: transform 0.2s ease, background 0.2s ease;
+}
+
+section ul li:hover {
+    background: #eaf3ff;
+    transform: translateX(5px);
+}
+
+/* Links in content */
+section a {
+    color: #007BFF;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section a:hover {
+    text-decoration: underline;
+}
